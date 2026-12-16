@@ -180,3 +180,76 @@
   flex-shrink: 0;
   color: var(--color-main);
 }
+
+/* Фильтры на картинках карточек: у каждой свой */
+.cards__item:nth-child(1) .card__image {
+  filter: grayscale(1);
+}
+
+.cards__item:nth-child(2) .card__image {
+  filter: sepia(0.8);
+}
+
+.cards__item:nth-child(3) .card__image {
+  filter: hue-rotate(90deg);
+}
+
+.cards__item:nth-child(4) .card__image {
+  filter: saturate(2.2);
+}
+
+.cards__item:nth-child(5) .card__image {
+  filter: contrast(1.4);
+}
+
+.cards__item:nth-child(6) .card__image {
+  filter: brightness(0.8);
+}
+
+.cards__item:nth-child(7) .card__image {
+  filter: invert(0.15);
+}
+
+.cards__item:nth-child(8) .card__image {
+  filter: blur(1px);
+}
+
+/* Модальное окно */
+
+.modal {
+  inline-size: min(90vw, 420px);
+  padding: var(--card-padding);
+  color: var(--color-main);
+  background-color: var(--color-background);
+  border: var(--border-width) solid var(--color-main);
+}
+
+.modal::backdrop {
+  background-color: rgb(0 0 0 / 60%);
+}
+
+.modal__title {
+  font-size: var(--title-size);
+  font-variation-settings: var(--font-weight-bold);
+}
+
+.modal__text {
+  margin-block: 12px var(--gap);
+  font-size: var(--text-size);
+  line-height: var(--text-line-height);
+}
+
+.modal__button {
+  padding-block: 8px;
+  padding-inline: 16px;
+  font-size: 14px;
+  background-color: var(--color-background);
+  border: var(--border-width) solid var(--color-main);
+  cursor: pointer;
+}
+
+.modal__button:hover,
+.modal__button:focus-visible {
+  color: var(--color-background);
+  background-color: var(--color-main);
+}
