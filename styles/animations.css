@@ -1,11 +1,90 @@
-/* Опишите в этом файле все keyframes для проекта и стили анимаций иконки Like.
+/* Keyframes и стили анимаций иконки Like.
+Классы для скриптов: like-icon, card__like-button, card__icon-button, is-liked, button__text */
 
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
+@keyframes heart-beat {
+  0% {
+    transform: scale(1);
+  }
 
-*/
+  30% {
+    transform: scale(1.35);
+  }
+
+  60% {
+    transform: scale(0.9);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes heart-fill {
+  from {
+    fill: transparent;
+  }
+
+  to {
+    fill: var(--color-accent);
+  }
+}
+
+.like-icon {
+  transform-origin: center;
+  transition: transform 0.2s steps(4);
+}
+
+.card__icon-button:hover .like-icon,
+.card__icon-button:focus-visible .like-icon {
+  transform: scale(1.15);
+}
+
+.card__icon-button:focus-visible,
+.card__like-button:focus-visible,
+.save-button:focus-visible {
+  outline: 2px dashed var(--color-main);
+  outline-offset: 3px;
+}
+
+.like-icon.is-liked {
+  animation: heart-beat 0.5s steps(5) 1;
+}
+
+.like-icon.is-liked .like-icon__fill {
+  animation: heart-fill 0.5s steps(2) forwards;
+}
+
+.card__like-button,
+.save-button {
+  transition:
+    background-color 0.2s steps(3),
+    color 0.2s steps(3);
+}
+
+.card__like-button:hover,
+.card__like-button:focus-visible,
+.save-button:hover,
+.save-button:focus-visible {
+  color: var(--color-background);
+  background-color: var(--color-main);
+}
+
+.save-button:hover .save-button__icon,
+.save-button:focus-visible .save-button__icon {
+  color: var(--color-background);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .like-icon,
+  .like-icon.is-liked,
+  .like-icon.is-liked .like-icon__fill,
+  .card__like-button,
+  .save-button {
+    animation: none;
+    transition: none;
+  }
+
+  .like-icon.is-liked .like-icon__fill {
+    fill: var(--color-accent);
+  }
+}

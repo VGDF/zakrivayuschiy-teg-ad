@@ -1,1 +1,74 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+  /* Шрифты */
+  --font-inter: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial,
+    sans-serif;
+  --font-pixel: 'Press Start 2P', 'Courier New', monospace;
+
+  /* Вариативный шрифт: значения оси веса */
+  --font-weight-regular: 'wght' 400;
+  --font-weight-bold: 'wght' 785;
+
+  /* Цвета */
+  --color-main: #000000;
+  --color-background: #ffffff;
+  --color-accent: #fd24af;
+  --color-label-outline: #ffffff;
+
+  /* Фон страницы: полоски в двух направлениях и вертикальный градиент */
+  --page-background:
+    repeating-linear-gradient(
+      90deg,
+      #d3d3d3 0,
+      #d3d3d3 2px,
+      transparent 2px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      #d3d3d3 0,
+      #d3d3d3 2px,
+      transparent 2px,
+      transparent 4px
+    ),
+    linear-gradient(180deg, #e7e7e7 0.01%, #1a1a1a 100%);
+
+  /* Размеры. Ширина шапки и карточек плавно меняется от 288px до 700px */
+  --content-width: clamp(288px, 100vw - 32px, 700px);
+  --border-width: 2px;
+  --gap: 25px;
+  --card-padding: 25px;
+  --page-padding-block: clamp(16px, 4vw, 40px);
+
+  /* Шапка */
+  --logo-size: clamp(24px, 7vw, 56px);
+  --subtitle-size: clamp(8px, 2vw, 14px);
+  --header-padding-block: clamp(20px, 6vw, 56px);
+
+  /* Карточки */
+  --title-size: 18px;
+  --text-size: 18px;
+  --text-line-height: 21px;
+  --label-size: 14px;
+  --like-icon-size: 22px;
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --gap: 20px;
+    --card-padding: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --gap: 16px;
+    --card-padding: 16px;
+    --title-size: 16px;
+    --text-size: 16px;
+    --text-line-height: 19px;
+    --label-size: 10px;
+    --like-icon-size: 20px;
+  }
+}

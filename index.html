@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,193 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <svg class="visually-hidden" aria-hidden="true" focusable="false">
+      <symbol id="floppy" viewBox="0 0 13 13">
+        <path fill="currentColor" d="M0 0h11v1h-11zM0 1h1v1h-1zM2 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM12 3h1v1h-1zM0 4h1v1h-1zM2 4h8v1h-8zM12 4h1v1h-1zM0 5h1v1h-1zM12 5h1v1h-1zM0 6h1v1h-1zM12 6h1v1h-1zM0 7h1v1h-1zM2 7h9v1h-9zM12 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM0 12h13v1h-13z" />
+      </symbol>
+    </svg>
+    <header class="header">
+      <h1 class="header__title">&lt;/HTML&gt;</h1>
+      <p class="header__subtitle">Закрывающий тег</p>
+    </header>
+    <main class="main">
+      <ul class="cards">
+        <li class="cards__item">
+          <article class="card">
+            <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+            <div class="card__image-wrapper">
+              <img class="card__image" src="./images/card-1.png" alt="Пиксельный фургон с едой, картинка к карточке 1" width="696" height="700" />
+              <span class="card__label">Старт</span>
+            </div>
+            <div class="card__content">
+              <p class="card__text">Это было самое начало пути: настроить окружение, разобраться с инструментами и понять, как устроено обучение.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                  <svg class="like-icon" width="22" height="20" viewBox="0 0 11 10" aria-hidden="true" focusable="false">
+                    <path class="like-icon__fill" d="M2 1h2v1h-2zM7 1h2v1h-2zM1 2h4v1h-4zM6 2h4v1h-4zM1 3h9v1h-9zM1 4h9v1h-9zM2 5h7v1h-7zM3 6h5v1h-5zM4 7h3v1h-3zM5 8h1v1h-1z" />
+                    <path class="like-icon__outline" d="M2 0h2v1h-2zM7 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM0 2h1v1h-1zM5 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1z" />
+                  </svg>
+                </button>
+                <button class="card__like-button" type="button"><span class="button__text">Like</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="cards__item">
+          <article class="card">
+            <h2 class="card__title">1 спринт: Основы HTML и работа с текстом</h2>
+            <div class="card__image-wrapper">
+              <img class="card__image" src="./images/card-2.png" alt="Пиксельный фургон с едой, картинка к карточке 2" width="696" height="700" loading="lazy" />
+              <span class="card__label">Любопытство</span>
+            </div>
+            <div class="card__content">
+              <p class="card__text">Первые страницы, теги и структура документа. Простая разметка оказалась основой для всего остального.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                  <svg class="like-icon" width="22" height="20" viewBox="0 0 11 10" aria-hidden="true" focusable="false">
+                    <path class="like-icon__fill" d="M2 1h2v1h-2zM7 1h2v1h-2zM1 2h4v1h-4zM6 2h4v1h-4zM1 3h9v1h-9zM1 4h9v1h-9zM2 5h7v1h-7zM3 6h5v1h-5zM4 7h3v1h-3zM5 8h1v1h-1z" />
+                    <path class="like-icon__outline" d="M2 0h2v1h-2zM7 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM0 2h1v1h-1zM5 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1z" />
+                  </svg>
+                </button>
+                <button class="card__like-button" type="button"><span class="button__text">Like</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="cards__item">
+          <article class="card">
+            <h2 class="card__title">2 спринт: Основы CSS и каскад</h2>
+            <div class="card__image-wrapper">
+              <img class="card__image" src="./images/card-3.png" alt="Пиксельный фургон с едой, картинка к карточке 3" width="696" height="700" loading="lazy" />
+              <span class="card__label">Азарт</span>
+            </div>
+            <div class="card__content">
+              <p class="card__text">Стили, селекторы и блочная модель. Страницы наконец-то стали выглядеть как задумано.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                  <svg class="like-icon" width="22" height="20" viewBox="0 0 11 10" aria-hidden="true" focusable="false">
+                    <path class="like-icon__fill" d="M2 1h2v1h-2zM7 1h2v1h-2zM1 2h4v1h-4zM6 2h4v1h-4zM1 3h9v1h-9zM1 4h9v1h-9zM2 5h7v1h-7zM3 6h5v1h-5zM4 7h3v1h-3zM5 8h1v1h-1z" />
+                    <path class="like-icon__outline" d="M2 0h2v1h-2zM7 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM0 2h1v1h-1zM5 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1z" />
+                  </svg>
+                </button>
+                <button class="card__like-button" type="button"><span class="button__text">Like</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="cards__item">
+          <article class="card">
+            <h2 class="card__title">3 спринт: Вёрстка по макету</h2>
+            <div class="card__image-wrapper">
+              <img class="card__image" src="./images/card-4.png" alt="Пиксельный фургон с едой, картинка к карточке 4" width="696" height="700" loading="lazy" />
+              <span class="card__label">Внимание</span>
+            </div>
+            <div class="card__content">
+              <p class="card__text">Работа по макету из Figma, сетки и адаптив. Мелкие детали оказались важнее, чем казалось.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                  <svg class="like-icon" width="22" height="20" viewBox="0 0 11 10" aria-hidden="true" focusable="false">
+                    <path class="like-icon__fill" d="M2 1h2v1h-2zM7 1h2v1h-2zM1 2h4v1h-4zM6 2h4v1h-4zM1 3h9v1h-9zM1 4h9v1h-9zM2 5h7v1h-7zM3 6h5v1h-5zM4 7h3v1h-3zM5 8h1v1h-1z" />
+                    <path class="like-icon__outline" d="M2 0h2v1h-2zM7 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM0 2h1v1h-1zM5 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1z" />
+                  </svg>
+                </button>
+                <button class="card__like-button" type="button"><span class="button__text">Like</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="cards__item">
+          <article class="card">
+            <h2 class="card__title">4 спринт: Адаптивная вёрстка и темы</h2>
+            <div class="card__image-wrapper">
+              <img class="card__image" src="./images/card-5.png" alt="Пиксельный фургон с едой, картинка к карточке 5" width="696" height="700" loading="lazy" />
+              <span class="card__label">Сосредоточенность</span>
+            </div>
+            <div class="card__content">
+              <p class="card__text">Брейкпоинты, контейнерные запросы и тёмная тема. Сайт подстраивается под любой экран.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                  <svg class="like-icon" width="22" height="20" viewBox="0 0 11 10" aria-hidden="true" focusable="false">
+                    <path class="like-icon__fill" d="M2 1h2v1h-2zM7 1h2v1h-2zM1 2h4v1h-4zM6 2h4v1h-4zM1 3h9v1h-9zM1 4h9v1h-9zM2 5h7v1h-7zM3 6h5v1h-5zM4 7h3v1h-3zM5 8h1v1h-1z" />
+                    <path class="like-icon__outline" d="M2 0h2v1h-2zM7 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM0 2h1v1h-1zM5 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1z" />
+                  </svg>
+                </button>
+                <button class="card__like-button" type="button"><span class="button__text">Like</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="cards__item">
+          <article class="card">
+            <h2 class="card__title">5 спринт: Шрифты, SVG и анимации</h2>
+            <div class="card__image-wrapper">
+              <img class="card__image" src="./images/card-6.png" alt="Пиксельный фургон с едой, картинка к карточке 6" width="696" height="700" loading="lazy" />
+              <span class="card__label">Радость</span>
+            </div>
+            <div class="card__content">
+              <p class="card__text">Вариативные шрифты, векторная графика и анимации. Страница ожила, а код стал аккуратнее.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                  <svg class="like-icon" width="22" height="20" viewBox="0 0 11 10" aria-hidden="true" focusable="false">
+                    <path class="like-icon__fill" d="M2 1h2v1h-2zM7 1h2v1h-2zM1 2h4v1h-4zM6 2h4v1h-4zM1 3h9v1h-9zM1 4h9v1h-9zM2 5h7v1h-7zM3 6h5v1h-5zM4 7h3v1h-3zM5 8h1v1h-1z" />
+                    <path class="like-icon__outline" d="M2 0h2v1h-2zM7 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM0 2h1v1h-1zM5 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1z" />
+                  </svg>
+                </button>
+                <button class="card__like-button" type="button"><span class="button__text">Like</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="cards__item">
+          <article class="card">
+            <h2 class="card__title">6 спринт: Основы JavaScript</h2>
+            <div class="card__image-wrapper">
+              <img class="card__image" src="./images/card-7.png" alt="Пиксельный фургон с едой, картинка к карточке 7" width="696" height="700" loading="lazy" />
+              <span class="card__label">Интерес</span>
+            </div>
+            <div class="card__content">
+              <p class="card__text">Переменные, функции и работа с DOM. Первые скрипты, которые реагируют на действия человека.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                  <svg class="like-icon" width="22" height="20" viewBox="0 0 11 10" aria-hidden="true" focusable="false">
+                    <path class="like-icon__fill" d="M2 1h2v1h-2zM7 1h2v1h-2zM1 2h4v1h-4zM6 2h4v1h-4zM1 3h9v1h-9zM1 4h9v1h-9zM2 5h7v1h-7zM3 6h5v1h-5zM4 7h3v1h-3zM5 8h1v1h-1z" />
+                    <path class="like-icon__outline" d="M2 0h2v1h-2zM7 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM0 2h1v1h-1zM5 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1z" />
+                  </svg>
+                </button>
+                <button class="card__like-button" type="button"><span class="button__text">Like</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="cards__item">
+          <article class="card">
+            <h2 class="card__title">Дальше: большие проекты и практика</h2>
+            <div class="card__image-wrapper">
+              <img class="card__image" src="./images/card-8.png" alt="Пиксельный фургон с едой, картинка к карточке 8" width="696" height="700" loading="lazy" />
+              <span class="card__label">Спокойствие</span>
+            </div>
+            <div class="card__content">
+              <p class="card__text">Впереди работа с интерфейсами, сборка и развёртывание проектов. Остаётся продолжать учиться.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+                  <svg class="like-icon" width="22" height="20" viewBox="0 0 11 10" aria-hidden="true" focusable="false">
+                    <path class="like-icon__fill" d="M2 1h2v1h-2zM7 1h2v1h-2zM1 2h4v1h-4zM6 2h4v1h-4zM1 3h9v1h-9zM1 4h9v1h-9zM2 5h7v1h-7zM3 6h5v1h-5zM4 7h3v1h-3zM5 8h1v1h-1z" />
+                    <path class="like-icon__outline" d="M2 0h2v1h-2zM7 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM0 2h1v1h-1zM5 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1z" />
+                  </svg>
+                </button>
+                <button class="card__like-button" type="button"><span class="button__text">Like</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+      <button class="save-button" type="button">
+        <svg class="save-button__icon" width="21" height="21" aria-hidden="true" focusable="false">
+          <use href="#floppy"></use>
+        </svg>
+        <span class="save-button__text">Сохранить на память</span>
+      </button>
+    </main>
     <script src="./scripts/like.js"></script>
   </body>
 </html>
